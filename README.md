@@ -2,8 +2,6 @@
 
 Washington, DC publishes how many students at each school are chronically absent, meaning they missed at least 10% of school days. The numbers come out several times a year in separate Excel files. This project joins the files school by school, checks them against each other, and asks a practical question: **if a school looks at its November number, how much does that say about where the year will end?**
 
-Built with AI pair-programming (Claude Code); I reviewed and ran it.
-
 ## What it found (2024-25, 229 schools)
 
 | Guess for the year-end figure | Average miss | Worst fifth of schools found |
